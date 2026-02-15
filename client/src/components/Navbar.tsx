@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { TerminalOverlay } from "./TerminalOverlay";
-import { BookOpen } from "lucide-react";
-import cmLogo from "@assets/logo.png"; // Assuming standard assets setup, otherwise use icon
+import cmLogo from "@assets/chinmaya-Mission_1771157588153.png";
 
 export function Navbar() {
   const [isTerminalOpen, setIsTerminalOpen] = useState(false);
@@ -20,9 +19,12 @@ export function Navbar() {
               className="group relative flex items-center gap-3 transition-transform active:scale-95 outline-none"
               title="Click for Terminal Access"
             >
-              <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 group-hover:border-primary transition-colors">
-                {/* Fallback to icon if image fails or isn't present, but ideally use logo */}
-                <span className="text-xl font-display font-bold text-primary">🕉️</span>
+              <div className="w-12 h-12 flex items-center justify-center">
+                <img 
+                  src={cmLogo} 
+                  alt="Chinmaya Mission" 
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div className="flex flex-col items-start">
                 <span className="font-display font-bold text-lg leading-none text-foreground">

@@ -5,6 +5,7 @@ import { useBooks } from "@/hooks/use-books";
 import { Input } from "@/components/ui/input";
 import { Search, Loader2 } from "lucide-react";
 import { motion } from "framer-motion";
+import cmLogo from "@assets/chinmaya-Mission_1771157588153.png";
 
 export default function Home() {
   const [search, setSearch] = useState("");
@@ -26,6 +27,9 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
             >
+              <div className="flex justify-center mb-8">
+                <img src={cmLogo} alt="Chinmaya Mission" className="w-24 h-24 object-contain" />
+              </div>
               <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-bold text-foreground mb-6">
                 Wisdom for <span className="text-primary italic">Modern Life</span>
               </h1>
@@ -89,7 +93,7 @@ export default function Home() {
       <footer className="bg-white border-t border-border/50 py-12">
         <div className="container-page text-center">
           <div className="mb-6 flex justify-center">
-            <span className="text-4xl">🕉️</span>
+            <img src={cmLogo} alt="Chinmaya Mission" className="w-16 h-16 object-contain" />
           </div>
           <p className="font-display font-bold text-lg mb-2">Chinmaya Mission</p>
           <p className="text-sm text-muted-foreground">© 2025 Publications Division. All rights reserved.</p>
